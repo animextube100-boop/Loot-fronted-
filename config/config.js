@@ -1,5 +1,5 @@
 /* LOOTVault V2 frontend settings */
-window.LOOT_API_BASE_URL = 'https://app-ff4dfd.subhub.tr';
+window.LOOT_API_BASE_URL = 'https://lootvaultv2dex.vercel.app';
 
 window.LOOT_API_ENDPOINTS = {
   account: '/api/account',
